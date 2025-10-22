@@ -1,0 +1,7 @@
+1,2     DBMS              RAJ sir     C011
+3,4     PBS             ARPITHA MAM   S918
+5,6     OOPS           SURENDRA sir   R405B
+7       lunch
+8       FRONT END      SEETHARAM SIR  M208
+9       CN             AJAY sir       M208
+10,11   LINEAR         SUBRAMANIM SIR C225

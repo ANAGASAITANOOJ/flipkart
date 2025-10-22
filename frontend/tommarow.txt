@@ -1,0 +1,7 @@
+1,2    DBMS                     RAJ SIR           c011
+3,4    pbs                     Arpitha mam        C308
+5,6    oops                   surendra sir        C309
+7      LUNCH
+8      front end               seetharam sir      M208 
+9      cn                      ajay SIR           M208
+10,11  linear                 Subramanim sir      C225
